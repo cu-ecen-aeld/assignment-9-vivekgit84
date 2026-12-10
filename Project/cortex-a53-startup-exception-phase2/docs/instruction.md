@@ -332,8 +332,7 @@ mov sp, x0
 From project root:
 
 ```powershell
-cmake -S . -B build -G Ninja ^
--DCMAKE_TOOLCHAIN_FILE="C:/Users/vivek/Downloads/cortex-a53-startup-exception-phase2/toolchain-aarch64.cmake"
+cmake -S . -B build -G Ninja -DCMAKE_TOOLCHAIN_FILE="toolchain-aarch64.cmake"
 ```
 
 Expected:
