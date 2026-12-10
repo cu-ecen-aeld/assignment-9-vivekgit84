@@ -356,6 +356,12 @@ Expected:
 [7/7] Linking CXX executable kernel.elf
 ```
 
+# Clean
+cmake --build build --target clean
+
+# Full clean
+Remove-Item -Recurse -Force build
+
 ---
 
 # Verify ELF
