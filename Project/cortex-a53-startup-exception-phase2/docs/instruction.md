@@ -1,6 +1,6 @@
 # Cortex-A53 Bare Metal Learning Project
 
-## Phase 2 - GIC and Timer Interrupt Framework
+## GIC and Timer Interrupt Framework based GICv2
 
 ---
 
