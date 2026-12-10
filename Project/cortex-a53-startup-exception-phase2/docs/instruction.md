@@ -767,6 +767,14 @@ The implementation is complete when:
 
 ---
 
+# Important Reality Check
+At this point build success does NOT guarantee. For Real Interrupt Success we still need:
+
+- Proper timer interrupt enable.
+- Confirm timer PPI number for your platform.
+- Enable the timer interrupt in the GIC.
+- Proper context save/restore in exception_entry.S.
+
 # Next Phase
 
 Later phases can add:
