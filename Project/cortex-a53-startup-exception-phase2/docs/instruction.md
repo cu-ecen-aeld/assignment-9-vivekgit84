@@ -312,7 +312,7 @@ If `main()` returns, `_start` enters a WFE loop.
 
 The vector table is aligned to 2 KB and contains separate entries for the AArch64 exception classes.
 
-Phase 2 keeps the unused entries as infinite loops and routes the **Current EL with SPx IRQ** entry to:
+This Phase keeps the unused entries as infinite loops and routes the **Current EL with SPx IRQ** entry to:
 
 ```asm
 IrqCurrentEL_SPX
@@ -675,7 +675,7 @@ aarch64-none-elf-nm build\kernel.elf | findstr /i "vectors IrqCurrentEL_SPX"
 
 # Debug Verification
 
-The most important Phase 2 runtime check is whether `g_timerTicks` changes while the CPU is in the WFI loop.
+The most important runtime check is whether `g_timerTicks` changes while the CPU is in the WFI loop.
 
 Inspect in a debugger or emulator:
 
@@ -726,9 +726,9 @@ This warning is acceptable for this learning phase. It will be addressed later w
 
 ---
 
-# Phase 2 Success Criteria
+# Success Criteria
 
-A successful Phase 2 build produces:
+A successful build produces:
 
 ```text
 build/
