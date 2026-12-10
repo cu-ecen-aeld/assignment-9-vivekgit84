@@ -1,3 +1,4 @@
+```plantuml
 @startuml
 
 title Cortex-A53 Bare-Metal Architecture\nPhase-1 through Phase-2 Step-8
@@ -61,7 +62,7 @@ deactivate GICC
 
 deactivate GIC
 
-MAIN -> IC : RegisterHandler(\nGenericTimerNonSecure,\nTimerHandler)
+MAIN -> IC : RegisterHandler(GenericTimerNonSecure, TimerHandler)
 
 MAIN -> TIMER : StartPeriodic()
 
@@ -129,7 +130,7 @@ ISR -> ISR : g_timerTicks++
 
 deactivate ISR
 
-IC --> EM
+IC --> EM : Handler complete
 
 deactivate IC
 
@@ -147,7 +148,7 @@ deactivate GICC
 
 deactivate GIC
 
-EM --> ENTRY
+EM --> ENTRY : IRQ handled
 
 deactivate EM
 
@@ -158,3 +159,4 @@ ENTRY --> VECTOR : ERET
 deactivate ENTRY
 
 @enduml
+```
